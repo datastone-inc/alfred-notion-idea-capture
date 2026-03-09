@@ -1,0 +1,22 @@
+# alfred-notion-idea-capture configuration
+# Copy this to ~/.alfred-scripts/notion-idea.conf
+# Or run setup.sh to generate it interactively.
+#
+# See README.md for how to find your data source ID.
+
+# Notion data source ID (the table inside your database container)
+DATA_SOURCE_ID="your-data-source-id-here"
+
+# macOS Keychain lookup keys for the Notion API token
+KEYCHAIN_ACCOUNT="notion-alfred"
+KEYCHAIN_SERVICE="notion-alfred-token"
+
+# Database property names and values
+# These defaults match a PARA Second Brain Notes* database.
+# Change these if your database uses different property names.
+PROP_TITLE="Title"
+PROP_TYPE="Type"
+PROP_TYPE_VALUE="Idea"
+PROP_SOURCE="Source"
+PROP_STATUS="Status"
+PROP_STATUS_VALUE="Inbox"

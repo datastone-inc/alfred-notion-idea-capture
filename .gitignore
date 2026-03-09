@@ -1,0 +1,5 @@
+# Never commit real config (contains data source IDs)
+config
+
+# macOS
+.DS_Store
